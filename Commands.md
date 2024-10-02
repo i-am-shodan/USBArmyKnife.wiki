@@ -59,7 +59,7 @@ DEFINE #FILE /file
 | ESP32M| Runs an ESP32 Marauder command | No | ESP32M <CMD> <ARGS> | ESP32M attack -t rickroll |
 | RUN_PAYLOAD| Runs another payload file or loads a PNG from the SD card | No | RUN_PAYLOAD <FILE> | RUN_PAYLOAD new.ds |
 
-## Supported Ducky commands
+## DuckyScript3 commands
 
 Script handling is achieved through the [DuckScriptInterpreter library](https://github.com/i-am-shodan/DuckScriptInterpreter) which provides pretty good support for most DuckyScript3 syntax. See that project for a full list of commands.
 
@@ -79,7 +79,7 @@ Script handling is achieved through the [DuckScriptInterpreter library](https://
 * RESTART_PAYLOAD
 * RESET
 
-## ESP32 Marauder
+## ESP32 Marauder commands
 The ESP32 Marauder is a tool designed for WiFi and Bluetooth analysis and attacks. It offers a range of offensive and defensive capabilities, such as frame capture, device enumeration, and frame transmission. It supports a variety of commands which can be run by using the ESP32M prefix:
 ```
 ESP32M scanap
