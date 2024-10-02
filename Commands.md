@@ -61,5 +61,61 @@ DEFINE #FILE /file
 
 ## Supported Ducky commands
 
-## ESP32 Marauder
+Script handling is achieved through the [DuckScriptInterpreter library](https://github.com/i-am-shodan/DuckScriptInterpreter) which provides pretty good support for most DuckyScript3 syntax. See that project for a full list of commands.
 
+[Documentation for the commands we do have support for is here](https://docs.hak5.org/hak5-usb-rubber-ducky/duckyscript-tm-quick-reference)
+* DELAY
+* STRING
+* STRINGLN
+* System keypresses (GUI, LSHIFT etc)
+* WAIT_FOR_BUTTON_PRESS
+* LED functions including LED_ON, LED_OFF, LED_R ,LEDG
+* REM
+* IF/ELSE IF
+* VAR
+* WHILE
+* DEFINE
+* ATTACKMODE
+* RESTART_PAYLOAD
+* RESET
+
+## ESP32 Marauder
+The ESP32 Marauder is a tool designed for WiFi and Bluetooth analysis and attacks. It offers a range of offensive and defensive capabilities, such as frame capture, device enumeration, and frame transmission. It supports a variety of commands which can be run by using the ESP32M prefix:
+```
+ESP32M scanap
+DELAY 10000
+ESP32M stopscan
+```
+
+For more details on how to use ESP32Marauder check out the projects documentation.
+* [attack](https://github.com/justcallmekoko/ESP32Marauder/wiki/attack)
+* [btspamall](https://github.com/justcallmekoko/ESP32Marauder/wiki/bt-spam-all)
+* [btwardrive](https://github.com/justcallmekoko/ESP32Marauder/wiki/bluetooth-wardrive)
+* [channel](https://github.com/justcallmekoko/ESP32Marauder/wiki/channel)
+* [clearlist](https://github.com/justcallmekoko/ESP32Marauder/wiki/clearlist)
+* [evilportal](https://github.com/justcallmekoko/ESP32Marauder/wiki/evilportal)
+* [gpsdata](https://github.com/justcallmekoko/ESP32Marauder/wiki/gpsdata)
+* [help](https://github.com/justcallmekoko/ESP32Marauder/wiki/help)
+* [led](https://github.com/justcallmekoko/ESP32Marauder/wiki/led)
+* [list](https://github.com/justcallmekoko/ESP32Marauder/wiki/list)
+* [load](https://github.com/justcallmekoko/ESP32Marauder/wiki/load-cmd)
+* [reboot](https://github.com/justcallmekoko/ESP32Marauder/wiki/reboot-cmd)
+* [save](https://github.com/justcallmekoko/ESP32Marauder/wiki/save-cmd)
+* [scanap](https://github.com/justcallmekoko/ESP32Marauder/wiki/scanap)
+* [scansta](https://github.com/justcallmekoko/ESP32Marauder/wiki/scansta)
+* [select](https://github.com/justcallmekoko/ESP32Marauder/wiki/select)
+* [settings](https://github.com/justcallmekoko/ESP32Marauder/wiki/settings-cmd)
+* [sigmon](https://github.com/justcallmekoko/ESP32Marauder/wiki/sigmon)
+* [sniffraw](https://github.com/justcallmekoko/ESP32Marauder/wiki/sniffraw)
+* [sniffbeacon](https://github.com/justcallmekoko/ESP32Marauder/wiki/sniffbeacon)
+* [sniffdeauth](https://github.com/justcallmekoko/ESP32Marauder/wiki/sniffdeauth)
+* [sniffesp](https://github.com/justcallmekoko/ESP32Marauder/wiki/sniffesp)
+* [sniffpmkid](https://github.com/justcallmekoko/ESP32Marauder/wiki/sniffpmkid)
+* [sniffpwn](https://github.com/justcallmekoko/ESP32Marauder/wiki/sniffpwn)
+* [sourapple](https://github.com/justcallmekoko/ESP32Marauder/wiki/sour-apple)
+* [ssid](https://github.com/justcallmekoko/ESP32Marauder/wiki/ssid)
+* [stopscan](https://github.com/justcallmekoko/ESP32Marauder/wiki/stopscan)
+* [samsungblespam](https://github.com/justcallmekoko/ESP32Marauder/wiki/samsung-ble-spam)
+* [swiftpair](https://github.com/justcallmekoko/ESP32Marauder/wiki/swiftpair-spam)
+* [update](https://github.com/justcallmekoko/ESP32Marauder/wiki/update)
+* [wardrive](https://github.com/justcallmekoko/ESP32Marauder/wiki/wardrive)
