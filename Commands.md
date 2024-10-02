@@ -38,22 +38,26 @@ The following commands are all related to USB functionality
 | AGENT_CONNECTED()| Function which returns TRUE if the agent is connected | No | AGENT_CONNECTED() | IF (AGENT_CONNECTED()) |
 
 ### File handling
+Many of the following commands require that a constant called #FILE exists. Define this via:
+```
+DEFINE #FILE /file
+```
 
-| Command     | Syntax      | Example      |
-| ------------- | ------------- | ------------- |
-| FILE_EXISTS()| Cell 1, Row 2 | Cell 2, Row 1 |
-| CREATE_FILE()| Cell 1, Row 2 | Cell 2, Row 1 |
-| DELETE_FILE()| Cell 1, Row 2 | Cell 2, Row 1 |
-| LOAD_FILES_FROM_SD()| Cell 1, Row 2 | Cell 2, Row 1 |
-| FILE_INDEX_VALID()| Cell 1, Row 2 | Cell 2, Row 1 |
+| Command     | Description | Blocks execution | Syntax      | Example      |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| FILE_EXISTS()| Function which returns TRUE if the file referenced by #FILE exists | No | FILE_EXISTS() | IF ( FILE_EXISTS() ) |
+| CREATE_FILE()| Create a 0 byte file from filename #FILE, returns true on success | No | CREATE_FILE() | IF ( CREATE_FILE() ) |
+| DELETE_FILE()| Deletes a file #FILE, returns true on success | No | DELETE_FILE() | IF ( DELETE_FILE() ) |
+| LOAD_FILES_FROM_SD()| Loads files from the SD card for later iteration, true on success | No | LOAD_FILES_FROM_SD() | IF ( LOAD_FILES_FROM_SD() ) |
+| FILE_INDEX_VALID()| Determines if the variable $FILE_INDEX is a valid index for a file loaded from the SD card | No | FILE_INDEX_VALID() | IF ( FILE_INDEX_VALID() ) |
 
 ### Other
 
-| Command     | Syntax      | Example      |
-| ------------- | ------------- | ------------- |
-| CALC| Cell 1, Row 2 | Cell 2, Row 1 |
-| ESP32M| Cell 1, Row 2 | Cell 2, Row 1 |
-| RUN_PAYLOAD| Cell 1, Row 2 | Cell 2, Row 1 |
+| Command     | Description | Blocks execution | Syntax      | Example      |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| CALC| Uses USB HID Consumer Device Control to spawn calc | No | CALC | CALC |
+| ESP32M| Runs an ESP32 Marauder command | No | ESP32M <CMD> <ARGS> | ESP32M attack -t rickroll |
+| RUN_PAYLOAD| Runs another payload file or loads a PNG from the SD card | No | RUN_PAYLOAD <FILE> | RUN_PAYLOAD new.ds |
 
 ## Supported Ducky commands
 
