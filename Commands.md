@@ -30,7 +30,7 @@ The following commands are all related to USB functionality
 | WAIT_FOR_USB_STORAGE_ACTIVITY_TO_STOP| Pauses script execution until read or writes to the USB mass storage stop for 1 second | Yes | WAIT_FOR_USB_STORAGE_ACTIVITY_TO_STOP| WAIT_FOR_USB_STORAGE_ACTIVITY_TO_STOP|
 | RAW_HID| Write raw USB HID keycodes | No | RAW_HID <OPTIONAL MODIFIER> <KEY> | RAW_HID SHIFT 0x64 |
 
-### Agent
+### On host agent
 
 | Command     | Description | Blocks execution | Syntax      | Example      |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
