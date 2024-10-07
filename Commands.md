@@ -58,6 +58,7 @@ DEFINE #FILE /file
 | CALC| Uses USB HID Consumer Device Control to spawn calc | No | CALC | CALC |
 | ESP32M| Runs an ESP32 Marauder command | No | ESP32M <CMD> <ARGS> | ESP32M attack -t rickroll |
 | RUN_PAYLOAD| Runs another payload file or loads a PNG from the SD card | No | RUN_PAYLOAD <FILE> | RUN_PAYLOAD new.ds |
+| KEYBOARD_LAYOUT | Set the keyboard layout for USB key presses. See [DuckScriptInterpreter library](https://github.com/i-am-shodan/DuckScriptInterpreter) for a list of available layouts| No | KEYBOARD_LAYOUT <locale name> | KEYBOARD_LAYOUT win_en-GB |
 
 ## DuckyScript3 commands
 
@@ -78,6 +79,8 @@ Script handling is achieved through the [DuckScriptInterpreter library](https://
 * ATTACKMODE
 * RESTART_PAYLOAD
 * RESET
+
+Key presses use the US keyboard layout by default. These can be changed with the command KEYBOARD_LAYOUT.
 
 ## ESP32 Marauder commands
 The ESP32 Marauder is a tool designed for WiFi and Bluetooth analysis and attacks. It offers a range of offensive and defensive capabilities, such as frame capture, device enumeration, and frame transmission. It supports a variety of commands which can be run by using the ESP32M prefix:
