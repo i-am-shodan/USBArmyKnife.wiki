@@ -66,13 +66,14 @@ Script handling is achieved through the [DuckScriptInterpreter library](https://
 
 [Documentation for the commands we do have support for is here](https://docs.hak5.org/hak5-usb-rubber-ducky/duckyscript-tm-quick-reference)
 * DELAY
-* STRING
-* STRINGLN
+* STRING (and STRING blocks)
+* STRINGLN (and STRINGLN blocks)
 * System keypresses (GUI, LSHIFT etc)
 * WAIT_FOR_BUTTON_PRESS
 * LED functions including LED_ON, LED_OFF, LED_R ,LEDG
 * REM
 * IF/ELSE IF
+* FUNCTION
 * VAR
 * WHILE
 * DEFINE
