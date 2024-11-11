@@ -37,6 +37,7 @@ The following commands are all related to USB functionality
 | Command     | Description | Blocks execution | Syntax      | Example      |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | AGENT_RUN| Runs a command using the agents execution interface, results appear in the log | No | AGENT_RUN <cmd> |AGENT_RUN dir |
+| WAIT_FOR_AGENT_RUN_RESULT | Waits until the results from an AGENT_RUN command have returned. Ensure the agent is connected and a command has been run prior to calling this command. | No | WAIT_FOR_AGENT_RUN_RESULT | WAIT_FOR_AGENT_RUN_RESULT |
 | AGENT_CONNECTED()| Function which returns TRUE if the agent is connected | No | AGENT_CONNECTED() | IF (AGENT_CONNECTED()) |
 
 ### File handling
