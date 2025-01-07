@@ -1,1 +1,42 @@
-TODO
+# Using Visual Studio Code
+
+1. Install [Visual Studio Code](https://code.visualstudio.com/Download)
+1. Install [PlatformIO Visual Studio Code extension](https://platformio.org/platformio-ide)
+1. Open VS Code and then Open the USB Army Knife directory
+1. Click the PlatformIO icon (Alien icon)
+
+1. (Remove the dongle if it was inserted) **Press and hold the hardware button**, insert the device, wait 1s and **release the button**.
+   * You should now seen a new COM port/serial device attached to your machine 
+
+1. In the menu expand the device you want to flash.
+   * For the T-Dongle S3 you should expand 'LILYGO-T-Dongle-S3'
+   * For any generic ESP32-S2 you should expand 'Generic-ESP32-S2'
+   * It may take a few seconds to populate the build menu after you've selected your device
+
+1. Press 'Upload'
+
+1. *Only if your device does NOT have an SD card.*
+   1. *Edit the files for the flash filesystem, these are stored in the 'data' directory.*
+   1. *Expand the Platform folder in the build menu from the previous step.*
+   1. *Click 'Upload Filesystem Image'.*
+
+1. When the upload has finished successfully, remove the dongle and insert the micro SD card if you have one
+
+# Using a web browser
+
+1. Download the latest code for your device
+    * [Visit this page](https://github.com/i-am-shodan/USBArmyKnife/actions/workflows/main.yml?query=is%3Asuccess+branch%3Amaster)
+    * Select the first/top most entry (this is the latest build)
+    * In the Artifacts section click download next to the model of device you have (only ESP32 based devices are currently supported)
+    * Extract the downloaded files
+1. Download [boot_app0.bin](https://github.com/espressif/arduino-esp32/blob/master/tools/partitions/boot_app0.bin). Make sure you press the 'Download raw file' button.
+1. Plug in your device, holding down any boot button that may exist
+1. Visit [https://esp.huhn.me/](https://esp.huhn.me/)
+1. Click Connect, select your ESP32 device and select Connect again
+1. Add the files and offsets seen in the image below. You need to pay special attention to the offsets for each file. Delete any other entries.
+![image](https://github.com/user-attachments/assets/fb8398de-cac4-4978-a8bc-3000fbe4abe8)
+
+1. Click Program
+1. In the Output window you should see lots of text scrolling, the device flashing then the following
+![image](https://github.com/user-attachments/assets/4157a2ba-81e6-4eed-b203-53459321ed14)
+1. Unplug and re-insert the device without any buttons being held down
