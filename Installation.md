@@ -2,6 +2,14 @@
 
 1. Install [Visual Studio Code](https://code.visualstudio.com/Download)
 1. Install [PlatformIO Visual Studio Code extension](https://platformio.org/platformio-ide)
+1. Clone the repository:
+    ```sh
+    git clone https://github.com/i-am-shodan/USBArmyKnife.git
+    ```
+1. Now you've cloned the repo you need to pull down the submodules. Run this command in the directory you just cloned to. If you don't do this you will get errors related to ESP32Maurauder
+    ```sh
+    git submodule update --init 
+    ```
 1. Open VS Code and then Open the USB Army Knife directory
 1. Click the PlatformIO icon (Alien icon)
 
@@ -21,6 +29,14 @@
    1. *Click 'Upload Filesystem Image'.*
 
 1. When the upload has finished successfully, remove the dongle and insert the micro SD card if you have one
+
+## Updating the codebase to the latest version
+
+If you want to update an existing install you need to:
+1. Use `git pull` to grab the latest changes to this repository
+1. Run `git submodule update --recursive` to make sure all the submodules are up to date
+1. Click 'Full Clean' in the PlatformIO build menu.
+At this point all your code and dependencies will be up to date and you can continue with the build steps above.
 
 # Using a web browser
 
