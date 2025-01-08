@@ -40,6 +40,8 @@ At this point all your code and dependencies will be up to date and you can cont
 
 # Using a web browser
 
+**This method is only suitable for devices WITH an SD card slot. This is because this flashing method does not allow you to create or manage a flash based file system. Using this method will cause the device to likely crash on start unless you have previous created this file system**
+
 1. Download the latest code for your device
     * [Visit this page](https://github.com/i-am-shodan/USBArmyKnife/actions/workflows/main.yml?query=is%3Asuccess+branch%3Amaster)
     * Select the first/top most entry (this is the latest build)
