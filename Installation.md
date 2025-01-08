@@ -19,6 +19,7 @@
 1. In the menu expand the device you want to flash.
    * For the T-Dongle S3 you should expand 'LILYGO-T-Dongle-S3'
    * For any generic ESP32-S2 you should expand 'Generic-ESP32-S2'
+   * Other devices we’ve added support for will appear in the list. You’ll need to only expand the device you have.
    * It may take a few seconds to populate the build menu after you've selected your device
 
 1. Press 'Upload'
