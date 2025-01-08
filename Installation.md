@@ -41,6 +41,8 @@ At this point all your code and dependencies will be up to date and you can cont
 
 # Using a web browser
 
+You can use the web browser method to flash ESP32 based devices. This has been tested on the Lilygo Dongle but on other devices YMMV. If you are unable to flash your device this way please use the VS Code method.
+
 **This method is only suitable for devices WITH an SD card slot. This is because this flashing method does not allow you to create or manage a flash based file system. Proceeding with an unsupported device will cause the device to likely crash on start, unless you have previously created this file system**
 
 1. Download the latest code for your device
