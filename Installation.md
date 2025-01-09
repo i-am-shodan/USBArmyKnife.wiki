@@ -1,4 +1,15 @@
-# Using Visual Studio Code
+# Preparing your SD card
+
+The USB Army Knife may not run correctly with large SD cards or those with newer filesystems. We recommend using one with at most one 32GB FAT32 partition for maximum compatibility. Smaller capacities can also be used. [This article on partitioning an SD card](https://www.instructables.com/Repartition-SD-Card-Windows/) can help with the process of doing this on Windows.
+
+Note on first run, if an SD card cannot be found with a supported filesystem the device will offer to format it for you. If you use this option the filesystem created on the SD card may not work under Windows. As such it is advised to create a suitable SD card off device.
+
+## Preparing your script file
+Be aware that your script file should have Windows style (CRLF) line endings. If your script is terminating on empty lines convert your script using unix2dos.
+
+# Installing firmware
+
+## Flashing with Visual Studio Code and PlatformIO
 
 1. Install [Visual Studio Code](https://code.visualstudio.com/Download)
 1. Install [PlatformIO Visual Studio Code extension](https://platformio.org/platformio-ide)
@@ -39,7 +50,7 @@ If you want to update an existing install you need to:
 1. Click 'Full Clean' in the PlatformIO build menu.
 At this point all your code and dependencies will be up to date and you can continue with the build steps above.
 
-# Using a web browser
+## Flashing with a web browser
 
 You can use the web browser method to flash ESP32 based devices. This has been tested on the Lilygo Dongle but on other devices YMMV. If you are unable to flash your device this way please use the VS Code method.
 
