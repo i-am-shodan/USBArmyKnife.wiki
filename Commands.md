@@ -21,11 +21,17 @@
 | SERIAL| Sets the speed on the serial interface | No | SERIAL <BAUD> | SERIAL 115200 |
 | BUTTON_LONG_PRESS()| After a call to WAIT_FOR_BUTTON_PRESS this function returns TRUE if is was a long press | No | BUTTON_LONG_PRESS() | IF (BUTTON_LONG_PRESS()) |
 | BUTTON_SHORT_PRESS()| After a call to WAIT_FOR_BUTTON_PRESS this function returns TRUE if is was a long press | No | BUTTON_SHORT_PRESS() | IF (BUTTON_SHORT_PRESS()) |
+| SET_SETTING_BOOL| Sets a device setting to the boolean value | No | SET_SETTING_BOOL <SETTING> <VALUE> | SET_SETTING_BOOL agentPollingEnabled 0 |
+| SET_SETTING_INT16| Sets a device setting to the int16 value | No | SET_SETTING_INT16 <SETTING> <VALUE> | SET_SETTING_BOOL agentPollingTime 60 |
+| SET_SETTING_UINT16| Sets a device setting to the uint16 value | No | SET_SETTING_UINT16 <SETTING> <VALUE> | SET_SETTING_BOOL usbDeviceType 2 |
+| SET_SETTING_STRING| Sets a device setting to the uint16 value | No | SET_SETTING_UINT16 <SETTING> <VALUE> | SET_SETTING_STRING usbDeviceManufacturer test  |
+| GET_SETTING_VALUE() | Gets a setting as a numeric value, not supported on string types | No | GET_SETTING_VALUE() | IF (GET_SETTING_VALUE() != 2)  |
 
 The following commands are all related to USB functionality
 | Command     | Description | Blocks execution | Syntax      | Example      |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | USB_MOUNT_DISK_READ_ONLY| Mount a file on the SD card as a read only mass storage device | No | USB_MOUNT_DISK_READ_ONLY FILE | USB_MOUNT_DISK_READ_ONLY /a.img |
+| USB_MOUNT_CDROM_READ_ONLY| Mount a file on the SD card as a read only CDROM device | No | USB_MOUNT_CDROM_READ_ONLY FILE | USB_MOUNT_CDROM_READ_ONLY /a.iso |
 | USB_NCM_PCAP_ON| Start PCAPing the connected network interface, this will create a file named usbncm_0.pcap on the SD card | No | USB_NCM_PCAP_ON | USB_NCM_PCAP_ON |
 | USB_NCM_PCAP_OFF| Stop PCAPing the connected network interface | No | USB_NCM_PCAP_OFF| USB_NCM_PCAP_OFF|
 | WAIT_FOR_USB_STORAGE_ACTIVITY| Pauses script execution until read or writes to the USB mass storage device occur | Yes | WAIT_FOR_USB_STORAGE_ACTIVITY | WAIT_FOR_USB_STORAGE_ACTIVITY  |
