@@ -15,7 +15,6 @@
 | Command     | Description | Blocks execution | Syntax      | Example      |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | WEB_OFF| Turns the web interface off | No | WEB_OFF | WEB_OFF |
-| WEB_ON| Turns the web interface on | No | WEB_ON | WEB_ON |
 | WIFI_OFF | Turns WiFi Off | No | WIFI_OFF | WIFI_OFF |
 | WIFI_ON| Turns WiFI On | No | WIFI_ON | WIFI_ON |
 | SERIAL| Sets the speed on the serial interface | No | SERIAL <BAUD> | SERIAL 115200 |
