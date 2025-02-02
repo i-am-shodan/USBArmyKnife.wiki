@@ -16,6 +16,7 @@
 
 ## The agent doesn’t start
 * Ensure your machine is 64-bit
+* If you are using the examples ensure your victim machine is either using a UK or US keyboard layout, and you’re using the right script.
 
 ## It types in the wrong characters
 * If your language is non-US you'll need to either:
