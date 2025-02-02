@@ -14,6 +14,9 @@
 * Had your OS loaded the driver?
 * Does it appear in network connections or device manager?
 
+## The agent doesn’t start
+* Ensure your machine is 64-bit
+
 ## It types in the wrong characters
 * If your language is non-US you'll need to either:
   * Use the KEYBOARD_LAYOUT command - see the wiki for more details
