@@ -23,5 +23,7 @@
   * Use the KEYBOARD_LAYOUT command - see the wiki for more details
   * Use the RAW_HID command - see the wiki for more details
 
+To add a new keyboard layout you’ll need to uncomment the locale line into platformio.ini and reflash your device. The documentation for KEYBOARD_LAYOUT defines the exact name you need to use to activate layout. This is often different than the line in the ini file.
+
 ## How can I get debug logs without website access
 * See https://github.com/i-am-shodan/USBArmyKnife/tree/master/tools
