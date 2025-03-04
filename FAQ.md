@@ -1,5 +1,10 @@
 # FAQ
 
+## USB HID commands don't seem to work / agent install is stuck on WAIT_FOR_USB_STORAGE_ACTIVITY
+It seems that some devices don't get autodetected as HID keyboards when they should. You can check this by ensuring your device is running in the default serial/HID mode and checking if a new keyboard appears in the Windows Device manager when you plug in. You should see a new keyboard appear when you plug the USB Army Knife in - even without a script being on the SD. If you don't see a new device then the USB Army Knife / your machines USB stack is failing to enumerate the device correctly.
+
+[People have reported](https://github.com/i-am-shodan/USBArmyKnife/issues/74) that blowing the USB_PHY_SEL efuse resolves this. However this is a one way operation and once the efuse is blown it cannot be undone. Check the installation page for more guidance on how to do this.
+
 ## I flashed the device using the web site but it doesn't come on
 * Triple check the offsets for each file, these may not be in the same order as the image on the wiki
 
