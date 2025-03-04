@@ -72,3 +72,17 @@ You can use the web browser method to flash ESP32 based devices. This has been t
 1. In the Output window you should see lots of text scrolling, the device flashing then the following
 ![image](https://github.com/user-attachments/assets/4157a2ba-81e6-4eed-b203-53459321ed14)
 1. Unplug and re-insert the device without any buttons being held down
+
+# Blowing eFuses to increase USB compatibility (optional)
+When an ESP32-S3 is plugged in, the bootloader initially sets the device as a USB Serial adapter with a Espressif VID/PID. The USB Army Knife then boots and reconfigures USB. This process might cause issue with some USB stacks, you'll know this includes you in a USB keyboard doesn't appear when the device is plugged in.
+[People have reported](https://github.com/i-am-shodan/USBArmyKnife/issues/74) that blowing the USB_PHY_SEL eFuse increase USB compatibility but disabling the boot loader from becoming a USB device.
+
+To blow your USB_PHY_SEL eFuse you'll need to use espefuse.py tool, it cannot be done online. The following instructions will work if you have a Visual Studio code environment set up.
+
+```
+pip install cryptography
+pip install ecdsa
+pip install bitstring
+pip install reedsolo
+pio pkg exec --package "platformio/tool-esptoolpy" -- espefuse.py --port COM13 summary
+```
