@@ -79,6 +79,8 @@ When an ESP32-S3 is plugged in, the bootloader initially sets the device as a US
 
 To blow your USB_PHY_SEL eFuse you'll need to use `espefuse.py` tool, it cannot be done online. The following instructions will work if you have a Visual Studio code environment set up.
 
+**DO NOT ATTEMPT THIS STEP UNTIL YOUR DEVICE HAS BEEN FLASHED CORRECTLY, IT WILL PREVENT YOU FROM FLASHING YOUR DEVICE OUTSIDE OF OTA MODE**
+
 In Visual Studio Code click the PIO (Alien icon) in the left hand bar. Click 'New Terminal' in the quick access menu. In the terminal type making sure to use your device's COM port.
 ```
 pip install cryptography
