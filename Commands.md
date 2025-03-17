@@ -66,7 +66,7 @@ DEFINE #FILE /file
 | CALC| Uses USB HID Consumer Device Control to spawn calc | No | CALC | CALC |
 | ESP32M| Runs an ESP32 Marauder command | No | ESP32M <CMD> <ARGS> | ESP32M attack -t rickroll |
 | RUN_PAYLOAD| Runs another payload file or loads a PNG from the SD card | No | RUN_PAYLOAD <FILE> | RUN_PAYLOAD new.ds |
-| KEYBOARD_LAYOUT | Set the keyboard layout for USB key presses. See [DuckScriptInterpreter library](https://github.com/i-am-shodan/DuckScriptInterpreter) for a list of available layouts| No | KEYBOARD_LAYOUT <locale name> | KEYBOARD_LAYOUT win_en-GB |
+| KEYBOARD_LAYOUT | Set the keyboard layout for USB key presses. See [DuckScriptInterpreter library](https://github.com/i-am-shodan/DuckScriptInterpreter) for a list of available layouts and the [UAK example for further guidance and syntax](https://github.com/i-am-shodan/USBArmyKnife/blob/master/examples/multiple_keyboard_layouts/autorun.ds). Languages need to be 'compiled in' through changes to the [platformio.ini](https://github.com/i-am-shodan/USBArmyKnife/blob/master/platformio.ini) | No | KEYBOARD_LAYOUT <locale name> | KEYBOARD_LAYOUT win_en-GB |
 
 ## DuckyScript3 commands
 
