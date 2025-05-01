@@ -8,8 +8,7 @@
 | DISPLAY_TEXT| Displays text on the hardware display | No | DISPLAY_TEXT \<X\> \<Y\> \<TEXT\> | DISPLAY_TEXT 0 20 Hello World |
 | DISPLAY_CLEAR| Clears the hardware display | No | DISPLAY_CLEAR | DISPLAY_CLEAR |
 | LED| Enables custom control of the hardware LED's HSL colour and brightness. HUE(0-255) SAT(0-100) LUM(0-100) BRIGHTNESS(0-255) | No | LED \<HUE\> \<SAT\>  \<LUM\> \<BRIGHTNESS\> | LED 0 100 100 255 |
-| LED_OFF| Turns the LED off | No | LED_OFF | LED_OFF |
-| LED_ON| Turns the LED on | No | LED_ON | LED_ON |
+| LED_OFF| Turns the LED off Command is already included in DuckyScript | No | LED_OFF | LED_OFF |
 | LED_B| Sets the LED to blue at full brightness This is an extension of the LED_R and LED_G commands already included in DuckyScript | No | LED_B | LED_B |
 
 ### Device / Hardware
