@@ -10,6 +10,9 @@
 | LED| Enables custom control of the hardware LED's HSL colour and brightness. HUE(0-255) SAT(0-100) LUM(0-100) BRIGHTNESS(0-255) | No | LED \<HUE\> \<SAT\>  \<LUM\> \<BRIGHTNESS\> | LED 0 100 100 255 |
 | LED_OFF| Turns the LED off Command is already included in DuckyScript | No | LED_OFF | LED_OFF |
 | LED_B| Sets the LED to blue at full brightness This is an extension of the LED_R and LED_G commands already included in DuckyScript | No | LED_B | LED_B |
+| WAIT_FOR_TOUCH | Pauses script execution until a touch event occurs | Yes | WAIT_FOR_TOUCH | WAIT_FOR_TOUCH  |
+| GET_X_POS() | Gets the last X coordinate, usually from a touch screen device | No | GET_X_POS() | GET_X_POS() |
+| GET_Y_POS() | Gets the last Y coordinate, usually from a touch screen device | No | GET_Y_POS() | GET_Y_POS() |
 
 ### Device / Hardware
 
@@ -18,6 +21,7 @@
 | WEB_OFF| Turns the web interface off | No | WEB_OFF | WEB_OFF |
 | WIFI_OFF | Turns WiFi Off | No | WIFI_OFF | WIFI_OFF |
 | WIFI_ON| Turns WiFI On | No | WIFI_ON | WIFI_ON |
+| WIFI_CONNECTED() | Returns true if the device is connected to a station or running in AP mode | No | WIFI_CONNECTED() | IF (WIFI_CONNECTED()) |
 | SERIAL| Sets the speed on the serial interface | No | SERIAL <BAUD> | SERIAL 115200 |
 | BUTTON_LONG_PRESS()| After a call to WAIT_FOR_BUTTON_PRESS this function returns TRUE if is was a long press | No | BUTTON_LONG_PRESS() | IF (BUTTON_LONG_PRESS()) |
 | BUTTON_SHORT_PRESS()| After a call to WAIT_FOR_BUTTON_PRESS this function returns TRUE if is was a long press | No | BUTTON_SHORT_PRESS() | IF (BUTTON_SHORT_PRESS()) |
@@ -37,6 +41,8 @@ The following commands are all related to USB functionality
 | WAIT_FOR_USB_STORAGE_ACTIVITY| Pauses script execution until read or writes to the USB mass storage device occur | Yes | WAIT_FOR_USB_STORAGE_ACTIVITY | WAIT_FOR_USB_STORAGE_ACTIVITY  |
 | WAIT_FOR_USB_STORAGE_ACTIVITY_TO_STOP| Pauses script execution until read or writes to the USB mass storage stop for 1 second | Yes | WAIT_FOR_USB_STORAGE_ACTIVITY_TO_STOP| WAIT_FOR_USB_STORAGE_ACTIVITY_TO_STOP|
 | RAW_HID| Write raw USB HID keycodes | No | RAW_HID <OPTIONAL MODIFIER> <KEY> | RAW_HID SHIFT 0x64 |
+| MOUSE_JIGGLE| Wiggle the mouse to keep the display alive | No | MOUSE_JIGGLE | MOUSE_JIGGLE |
+| MOUSE_MOVE| Move the mouse the relative X and Y amounts | No | MOUSE_MOVE <XPOS> <YPOS> | MOUSE_MOVE 10 10 |
 
 ### On host agent
 
@@ -67,6 +73,7 @@ DEFINE #FILE /file
 | CALC| Uses USB HID Consumer Device Control to spawn calc | No | CALC | CALC |
 | ESP32M| Runs an ESP32 Marauder command | No | ESP32M <CMD> <ARGS> | ESP32M attack -t rickroll |
 | RUN_PAYLOAD| Runs another payload file or loads a PNG from the SD card | No | RUN_PAYLOAD <FILE> | RUN_PAYLOAD new.ds |
+| PARTITION_SWAP | Used on the watch firmware to swap to the other firmware partition | No | PARTITION_SWAP  | PARTITION_SWAP  |
 | KEYBOARD_LAYOUT | Set the keyboard layout for USB key presses. See [DuckScriptInterpreter library](https://github.com/i-am-shodan/DuckScriptInterpreter) for a list of available layouts and the [UAK example for further guidance and syntax](https://github.com/i-am-shodan/USBArmyKnife/blob/master/examples/multiple_keyboard_layouts/autorun.ds). Languages need to be 'compiled in' through changes to the [platformio.ini](https://github.com/i-am-shodan/USBArmyKnife/blob/master/platformio.ini) | No | KEYBOARD_LAYOUT <locale name> | KEYBOARD_LAYOUT win_en-GB |
 
 ## DuckyScript3 commands
