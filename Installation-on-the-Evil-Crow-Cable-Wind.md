@@ -8,3 +8,5 @@ It is highly recommended that you flash this device with Visual Studio Code. Thi
 * Click ‘upload filesystem image’
 
 It is highly recommended to connect this device to an existing access point. If you don’t, the device will try to host an access point and overheat which will cause the WiFi to be temporarily turned off.
+
+This example https://github.com/i-am-shodan/USBArmyKnife/blob/master/examples/wifi_connect_to_existing_ap/autorun.ds can show you how to connect to an existing access point.
