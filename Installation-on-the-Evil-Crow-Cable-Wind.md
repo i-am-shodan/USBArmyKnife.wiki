@@ -1,0 +1,10 @@
+It is highly recommended that you flash this device with Visual Studio Code. This provides you with the easiest way to flash the code and deploy new DuckyScript files to the device.
+
+* Follow the general installation instructions to download VS Code, setup platform io and download the code.
+* Select Evil-Crow-Cable-Wind as your platform
+* Place a magnet on top of the device and plug in
+* Click Upload to flash the firmware
+* Add your ducky script files to the data directory
+* Click ‘upload filesystem image’
+
+It is highly recommended to connect this device to an existing access point. If you don’t, the device will try to host an access point and overheat which will cause the WiFi to be temporarily turned off.
