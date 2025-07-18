@@ -8,6 +8,8 @@ It is highly recommended that you flash this device with Visual Studio Code. Thi
 * Expand the Platform folder in the build menu from the previous step.
 Click 'Upload Filesystem Image'.
 
+Installation instructions (with pictures) are also available from the [Evil Crow Wind project itself](https://github.com/joelsernamoreno/EvilCrowCable-Wind?tab=readme-ov-file#alternative-firmware-usb-army-knife)
+
 # IMPORTANT - Connecting to an access point
 It is highly recommended you either disable WiFi or connect this device to an existing access point. If you don’t, the device will broadcast its own access point which will cause the device to overheat. This in turn will cause the WiFi to be temporarily turned off.
 
