@@ -64,6 +64,7 @@ DEFINE #FILE /file
 | CREATE_FILE()| Create a 0 byte file from filename #FILE, returns true on success | No | CREATE_FILE() | IF ( CREATE_FILE() ) |
 | DELETE_FILE()| Deletes a file #FILE, returns true on success | No | DELETE_FILE() | IF ( DELETE_FILE() ) |
 | LOAD_FILES_FROM_SD()| Loads files from the SD card for later iteration, true on success | No | LOAD_FILES_FROM_SD() | IF ( LOAD_FILES_FROM_SD() ) |
+| LOAD_DS_FILES_FROM_SD()| Loads only Ducky Script files from the SD card for later iteration, true on success | No | LOAD_DS_FILES_FROM_SD() | IF ( LOAD_DS_FILES_FROM_SD() ) |
 | FILE_INDEX_VALID()| Determines if the variable $FILE_INDEX is a valid index for a file loaded from the SD card | No | FILE_INDEX_VALID() | IF ( FILE_INDEX_VALID() ) |
 
 ### Other
