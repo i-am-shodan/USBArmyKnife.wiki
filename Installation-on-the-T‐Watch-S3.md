@@ -55,7 +55,7 @@ TODO
     git submodule update --init 
     ```
 1. Open VS Code and then Open the USB Army Knife directory
-1. Add the files you wanted added to the the flash filesystem to the 'data' directory. You should start with all the files in the [Watch examples directory](./examples/watch/) 
+1. Add the files you wanted added to the the flash filesystem to the 'data' directory. You should start with all the files in the [Watch examples directory](https://github.com/i-am-shodan/USBArmyKnife/tree/master/examples/watch) 
 1. Click the PlatformIO icon (Alien icon)
 1. Expand the Platform folder in the build menu from the previous step. Select your watch platform (LILYGO-T-Watch-S3)
 1. Click 'Upload Filesystem Image'.
