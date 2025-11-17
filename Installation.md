@@ -93,3 +93,4 @@ You should see a summary of your current eFuse state. Now run:
 ```
 pio pkg exec --package "platformio/tool-esptoolpy" -- espefuse.py --port COM3 burn_efuse USB_PHY_SEL 1
 ```
+hi
