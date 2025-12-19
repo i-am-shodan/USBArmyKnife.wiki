@@ -95,3 +95,4 @@ pio pkg exec --package "platformio/tool-esptoolpy" -- espefuse.py --port COM3 bu
 ```
 hi you should probably make this read only
 hi 2 yea u sure really need that 
+hi I also think that read only is needed here
