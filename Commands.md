@@ -81,7 +81,7 @@ DEFINE #FILE /file
 
 Script handling is achieved through the [DuckScriptInterpreter library](https://github.com/i-am-shodan/DuckScriptInterpreter) which provides pretty good support for most DuckyScript3 syntax. See that project for a full list of commands.
 
-[Documentation for the commands we do have support for is here](https://docs.hak5.org/hak5-usb-rubber-ducky/duckyscript-tm-quick-reference)
+[Documentation for the commands we do have support for is here](https://docs.hak5.org/hak5-usb-rubber-ducky/duckyscript-quick-reference/)
 * DELAY
 * STRING (and STRING blocks)
 * STRINGLN (and STRINGLN blocks)
