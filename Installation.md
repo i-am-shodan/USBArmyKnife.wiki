@@ -57,7 +57,7 @@ You can use the web browser method to flash ESP32 based devices. This has been t
 **This method is only suitable for devices WITH an SD card slot. This is because this flashing method does not allow you to create or manage a flash based file system. Proceeding with an unsupported device will cause the device to likely crash on start, unless you have previously created this file system**
 
 1. Download the latest code for your device
-    * [Visit this page](https://github.com/i-am-shodan/USBArmyKnife/actions/workflows/main.yml?query=is%3Asuccess+branch%3Amaster)
+    * [Visit this page](https://github.com/i-am-shodan/USBArmyKnife/releases)
     * Select the first/top most entry (this is the latest build)
     * In the Artifacts section click download next to the model of device you have (only ESP32 based devices are currently supported)
     * Extract the downloaded files
